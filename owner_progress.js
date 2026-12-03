@@ -202,6 +202,16 @@ const ownerProgress = [
   "marathon-whatiftemporada1--ep8",
   "marathon-whatiftemporada1--ep9",
   "marathon-whatiftemporada1",
+  "marathon-wandavision--ep1",
+  "marathon-wandavision--ep2",
+  "marathon-wandavision--ep3",
+  "marathon-wandavision--ep4",
+  "marathon-wandavision--ep5",
+  "marathon-wandavision--ep6",
+  "marathon-wandavision--ep7",
+  "marathon-wandavision--ep8",
+  "marathon-wandavision--ep9",
+  "marathon-wandavision",
   "marathon-yosoygroottemporada1",
   "marathon-yosoygroottemporada2"
 ];
