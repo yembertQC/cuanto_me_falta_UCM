@@ -212,6 +212,13 @@ const ownerProgress = [
   "marathon-wandavision--ep8",
   "marathon-wandavision--ep9",
   "marathon-wandavision",
+  "marathon-thefalconandthewintersoldier--ep1",
+  "marathon-thefalconandthewintersoldier--ep2",
+  "marathon-thefalconandthewintersoldier--ep3",
+  "marathon-thefalconandthewintersoldier--ep4",
+  "marathon-thefalconandthewintersoldier--ep5",
+  "marathon-thefalconandthewintersoldier--ep6",
+  "marathon-thefalconandthewintersoldier",
   "marathon-yosoygroottemporada1",
   "marathon-yosoygroottemporada2"
 ];
