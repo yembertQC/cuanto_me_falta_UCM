@@ -219,6 +219,10 @@ const ownerProgress = [
   "marathon-thefalconandthewintersoldier--ep5",
   "marathon-thefalconandthewintersoldier--ep6",
   "marathon-thefalconandthewintersoldier",
+  "marathon-shangchiylaleyendadelosdiezanillos",
+  "marathon-spidermanfarfromhome",
+  "marathon-eternals",
+  "marathon-spidermannowayhome",
   "marathon-yosoygroottemporada1",
   "marathon-yosoygroottemporada2"
 ];
