@@ -223,6 +223,7 @@ const ownerProgress = [
   "marathon-spidermanfarfromhome",
   "marathon-eternals",
   "marathon-spidermannowayhome",
+  "marathon-doctorstrangeenelmultiversodelalocura",
   "marathon-yosoygroottemporada1",
   "marathon-yosoygroottemporada2"
 ];
